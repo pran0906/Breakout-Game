@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  padding: 16px;
+  background: #1d2b53;
+  color: #fff1e8;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  max-width: 600px;
+  margin: 0 auto 8px;
+}
+
+canvas {
+  width: 100%;
+  max-width: 600px;
+  background: #000;
+  border: 3px solid #fff1e8;
+  touch-action: none;   /* stops page scrolling while playing on phone */
+}
